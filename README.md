@@ -15,12 +15,12 @@ Ankara'da yaşayan **Full-Stack Developer**ım. 13 yılı aşkın süredir yazı
 - **[CV Builder](https://github.com/dead1yghost/cv-builder)** — ATS skor analizli CV oluşturucu. PHP, MySQL.
 
 ### Teknolojiler
-**Diller:** PHP · TypeScript · JavaScript · Python · Java · SQL · Bash
-**Web:** Laravel · Next.js · React · Node.js · Django · Tailwind
-**Veritabanı:** PostgreSQL · MySQL · Prisma
-**VoIP:** FreeSWITCH · Kamailio · RTPengine · SIP · WebRTC
-**DevOps:** Docker · GitHub Actions · Linux · Nginx/Caddy · Cloudflare · GCP
-**Sistem ve ağ:** Active Directory · VMware ESXi · Hyper-V · WireGuard · Firewall/VLAN
+- **Diller:** PHP · TypeScript · JavaScript · Python · Java · SQL · Bash
+- **Web:** Laravel · Next.js · React · Node.js · Django · Tailwind
+- **Veritabanı:** PostgreSQL · MySQL · Prisma
+- **VoIP:** FreeSWITCH · Kamailio · RTPengine · SIP · WebRTC
+- **DevOps:** Docker · GitHub Actions · Linux · Nginx/Caddy · Cloudflare · GCP
+- **Sistem ve ağ:** Active Directory · VMware ESXi · Hyper-V · WireGuard · Firewall/VLAN
 
 ### İletişim
 [LinkedIn](https://www.linkedin.com/in/sabri-cengiz) · [sabricngz@gmail.com](mailto:sabricngz@gmail.com)
